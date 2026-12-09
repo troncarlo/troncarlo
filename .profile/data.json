@@ -1,5 +1,5 @@
 {
- "key": "2493798e",
+ "key": "da2e1fad",
  "stars": 2,
  "contributions": 545,
  "repos": 5,
@@ -103,9 +103,13 @@
    {
     "c": 0,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
