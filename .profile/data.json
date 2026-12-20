@@ -1,7 +1,7 @@
 {
- "key": "aed336f",
+ "key": "9fa5985a",
  "stars": 2,
- "contributions": 686,
+ "contributions": 687,
  "repos": 5,
  "followers": 7,
  "languages": [
@@ -15,43 +15,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -121,10 +84,23 @@
     "today": false
    },
    {
-    "c": 20,
+    "c": 21,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
