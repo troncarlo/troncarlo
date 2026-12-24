@@ -1,6 +1,6 @@
 {
- "key": "30fdea97",
- "stars": 2,
+ "key": "c3fdf179",
+ "stars": 3,
  "contributions": 699,
  "repos": 5,
  "followers": 7,
@@ -108,15 +108,19 @@
    {
     "c": 0,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 9
  },
  "pins": [],
@@ -131,20 +135,11 @@
    "topics": []
   },
   {
-   "name": "lastfm-listener-for-discord",
-   "url": "https://github.com/troncarlo/lastfm-listener-for-discord",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "giusebot",
    "url": "https://github.com/troncarlo/giusebot",
    "text": "miglior bot zozzapp in italia!!!",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "JavaScript",
    "topics": [
     "baileys",
@@ -153,6 +148,15 @@
     "whatsapp",
     "zykbot"
    ]
+  },
+  {
+   "name": "lastfm-listener-for-discord",
+   "url": "https://github.com/troncarlo/lastfm-listener-for-discord",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "troncarlo",
